@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-HESG861212MSPRLD10
+HESG861212MSPRLD10
